@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ar">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>مشغل فيديو بنقرة</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- صورة الخلفية الأولية -->
+    <img id="poster" src="https://a.top4top.io/p_35960kpp80.png" alt="poster image">
+    <!-- عنصر الفيديو؛ src سيضبط ديناميكياً في script.js -->
+    <video id="player" crossorigin playsinline webkit-playsinline></video>
+    <!-- إرشاد للمستخدم (خفيف) -->
+    <div id="hint">اضغط في أي مكان للتشغيل / الإيقاف</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
